@@ -1,0 +1,131 @@
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: #000000;
+}
+.top-icons {
+  margin-left: 45px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+.top-icons a:link {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+.top-icons a:visited {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+.top-icons a:hover {
+  color: #fce8ee;
+  background-color: transparent;
+  text-decoration: none;
+}
+.navbar {
+  background-color: #fce8ee;
+}
+.navbar-nav {
+  font-size: 15px;
+  font-weight: 500;
+  word-spacing: 2px;
+}
+
+.dropdown-menu a:hover {
+  background-color: #fce8ee;
+  text-decoration: none;
+}
+.carousel-inner {
+  width: 100%;
+  max-height: 400px !important;
+}
+.card-img {
+  width: 100%;
+}
+
+.card-img:hover {
+  box-shadow: 5px 5px 20px #34343479;
+}
+.card .card-body:hover {
+  box-shadow: 5px 5px 20px #34343479;
+}
+
+.picture {
+  position: relative;
+}
+.pict-hover {
+  position: absolute;
+  width: 80%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1s ease-out;
+}
+.pict-hover:hover {
+  opacity: 1;
+}
+
+.container {
+  max-width: 720px;
+  margin: 24px auto 48px auto;
+}
+
+.column {
+  display: inline-block;
+  text-align: center;
+}
+
+a:hover {
+  text-decoration: none;
+}
+.column img {
+  display: flex;
+  width: 80%;
+}
+.column#caption {
+  position: relative;
+}
+.column#caption .text {
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: all 0.8s ease;
+  z-index: 1;
+}
+.column#caption .text h1 {
+  margin: 0;
+  color: white;
+}
+.column#caption:hover .text {
+  opacity: 1;
+}
+.column#caption:hover img {
+  filter: brightness(30%);
+}
+
+.mb-2 a {
+  color: black;
+}
+
+.mb-2 a:hover {
+  color: #f687a7;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.text-start {
+  text-align: justify;
+}
+
+.btn .rounded-5 .btn1 {
+  background-color: #fce8ee;
+  color: #000000;
+}
